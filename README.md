@@ -1,16 +1,19 @@
-## Hi there 👋
+### Hi there 👋
+### Fateme Ebrahimi Fishani
 
-<!--
-**fatemeebf/fatemeebf** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi, I’m a Front‑End Developer with a Bachelor’s degree in Computer Science, passionate about transforming ideas into clean, responsive, and user‑focused digital experiences.
 
-Here are some ideas to get you started:
+I specialize in building modern web interfaces using HTML, CSS, Bootstrap, and JavaScript, supported by Git for efficient version control. I also leverage Python and Jupyter Notebook when data exploration, experimentation, or automation adds value to a project.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+What drives me most is curiosity. Technology evolves quickly, and I enjoy staying in motion with it—learning new tools, refining my skills, and constantly challenging myself to build better solutions than yesterday.
+
+I’m driven by ambition, committed to quality, and always eager to expand my skill set and take on new challenges.
+
+### 🛠 Tech Stack
+[![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://html.com/)
+[![CSS](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://www.w3.org/Style/CSS/)
+[![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)](https://getbootstrap.com/)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
+[![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)](https://jupyter.org/)
+[![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com/)
