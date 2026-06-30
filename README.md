@@ -1,13 +1,11 @@
-### Hi there 👋
-### Fateme Ebrahimi Fishani
+| This is Fateme Ebrahimi
 
 Hi, I’m a Front‑End Developer with a Bachelor’s degree in Computer Science, passionate about transforming ideas into clean, responsive, and user‑focused digital experiences.
 
 I specialize in building modern web interfaces using HTML, CSS, Bootstrap, and JavaScript, supported by Git for efficient version control. I also leverage Python and Jupyter Notebook when data exploration, experimentation, or automation adds value to a project.
+I was and still am Interested in Data Science and Business Intelligence, but currently I'm expanding my skills in Frontend Development.
 
-What drives me most is curiosity. Technology evolves quickly, and I enjoy staying in motion with it—learning new tools, refining my skills, and constantly challenging myself to build better solutions than yesterday.
-
-I’m driven by ambition, committed to quality, and always eager to expand my skill set and take on new challenges.
+What drives me most is curiosity is how Technology evolves quickly, and I enjoy staying in motion with it—learning new tools, refining my skills, and constantly challenging myself to build better solutions than yesterday.
 
 ### 🛠 Tech Stack
 [![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://html.com/)
